@@ -17,10 +17,10 @@ export default function ServicesSection() {
   ];
 
   return (
-    <section className="px-8 py-24 bg-[#F5F5F5]">
+    <section className="px-4 sm:px-8 lg:px-16 py-16 sm:py-24 bg-[#F5F5F5]">
       {/* Heading */}
-      <div className="text-center mb-12">
-        <h2 className="text-4xl font-light">
+      <div className="text-center mb-8 sm:mb-12">
+        <h2 className="text-3xl sm:text-4xl font-light">
           What we <span className="bg-green-300 px-3 py-1 rounded-full">can</span> offer you!
         </h2>
       </div>
@@ -31,16 +31,16 @@ export default function ServicesSection() {
           <motion.div
             key={index}
             whileHover={{ scale: 1.02 }}
-            className="flex justify-between items-center py-6 cursor-pointer transition-transform"
+            className="flex flex-col sm:flex-row justify-between items-start sm:items-center py-6 cursor-pointer transition-transform gap-4 sm:gap-0"
           >
             {/* Left description */}
-            <p className="text-gray-500 w-1/3">{service.desc}</p>
+            <p className="text-gray-500 sm:w-1/3">{service.desc}</p>
 
             {/* Center title */}
-            <h3 className="text-xl font-semibold w-1/2">{service.title}</h3>
+            <h3 className="text-lg sm:text-xl font-semibold sm:w-1/2">{service.title}</h3>
 
             {/* Right arrow */}
-            <span className="text-2xl text-gray-700 hover:text-black transition-colors">
+            <span className="text-xl sm:text-2xl text-gray-700 hover:text-black transition-colors">
               →
             </span>
           </motion.div>

@@ -2,9 +2,9 @@ export default function NewsletterFooter() {
   return (
     <footer>
       {/* Newsletter */}
-      <div className="bg-green-100 p-12 text-center relative">
-        <h2 className="text-4xl font-bold mb-4">Subscribe to our newsletter</h2>
-        <p className="text-gray-700 mb-6">
+      <div className="bg-green-100 px-4 sm:px-8 lg:px-16 py-12 sm:py-16 text-center relative">
+        <h2 className="text-2xl sm:text-4xl font-bold mb-4">Subscribe to our newsletter</h2>
+        <p className="text-gray-700 mb-6 max-w-xl mx-auto px-2">
           To make your stay special and even more memorable
         </p>
         <button className="bg-black text-white px-6 py-3 rounded hover:scale-105 transition-transform">
@@ -12,13 +12,13 @@ export default function NewsletterFooter() {
         </button>
 
         {/* Decorative shapes */}
-        <div className="absolute -top-6 left-1/2 transform -translate-x-1/2 w-24 h-12 bg-pink-300 rounded-t-full"></div>
-        <div className="absolute top-0 right-10 w-32 h-2 bg-red-400 rounded-full"></div>
+        <div className="absolute -top-6 left-1/2 transform -translate-x-1/2 w-16 h-8 sm:w-24 sm:h-12 bg-pink-300 rounded-t-full"></div>
+        <div className="absolute top-0 right-6 sm:right-10 w-20 h-2 sm:w-32 bg-red-400 rounded-full"></div>
       </div>
 
       {/* Footer Links */}
-      <div className="bg-gray-900 text-gray-200 px-8 py-12">
-        <div className="grid md:grid-cols-4 gap-12 mb-8">
+      <div className="bg-gray-900 text-gray-200 px-4 sm:px-8 lg:px-16 py-12">
+        <div className="grid gap-8 sm:gap-12 md:grid-cols-4 mb-8">
           {/* Column 1 */}
           <div>
             <h3 className="text-lg font-semibold mb-4">Company</h3>
@@ -66,7 +66,7 @@ export default function NewsletterFooter() {
         {/* Bottom copyright */}
         <div className="flex flex-col md:flex-row justify-between items-center border-t border-gray-700 pt-6">
           <p className="text-sm">&copy; 2026 Company Name. All rights reserved.</p>
-          <ul className="flex gap-6 mt-4 md:mt-0">
+          <ul className="flex gap-4 sm:gap-6 mt-4 md:mt-0">
             <li className="hover:text-white cursor-pointer">Privacy</li>
             <li className="hover:text-white cursor-pointer">Terms</li>
             <li className="hover:text-white cursor-pointer">Contact</li>
