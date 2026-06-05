@@ -3,7 +3,6 @@ import { motion } from "framer-motion";
 export default function Hero() {
   return (
     <section className="relative flex flex-col items-center text-center px-4 sm:px-6 lg:px-12 py-16 sm:py-24 bg-[#F5F5F5]">
-      {/* Headline */}
       <motion.h1
         initial={{ opacity: 0, y: 40 }}
         animate={{ opacity: 1, y: 0 }}
@@ -15,13 +14,11 @@ export default function Hero() {
         <span className="bg-green-300 px-3 rounded-full">status</span> Quo with
       </motion.h1>
 
-      {/* Description */}
       <p className="mt-6 max-w-2xl text-gray-600 px-2">
         We are a team of strategists, designers, communicators, researchers. Together, we believe
         that progress only happens when you refuse to play things safe.
       </p>
 
-      {/* Floating Avatars */}
       <div className="flex gap-4 sm:gap-6 mt-10 flex-wrap justify-center">
         <motion.img
           src="/images/Trams3.png"
@@ -46,7 +43,6 @@ export default function Hero() {
         />
       </div>
 
-      {/* Decorative Shapes */}
       <div className="absolute left-0 top-1/3 w-16 h-16 sm:w-24 sm:h-24 bg-black rounded-full opacity-20"></div>
       <div className="absolute right-0 top-1/4 w-20 h-10 sm:w-32 sm:h-16 bg-purple-400 rounded-t-full opacity-30"></div>
     </section>

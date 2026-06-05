@@ -18,7 +18,6 @@ export default function Testimonials() {
           to use and reliable.”
         </p>
 
-        {/* Floating avatars */}
         <div className="absolute -top-12 left-1/2 transform -translate-x-1/2 flex gap-4 sm:gap-6">
           <motion.img
             src="/images/Trams5.png"
